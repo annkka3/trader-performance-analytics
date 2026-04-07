@@ -1,0 +1,9 @@
+market_regime,funded_status,trader_days,avg_net_pnl_usd,avg_win_rate,avg_rr,avg_risk_per_trade_pct,avg_drawdown_pct,rule_violation_rate
+trending,funded,47754,173.21,0.5495,1.6443,0.5932,1.5776,0.1706
+trending,not_funded,134551,-82.21,0.5212,1.1481,0.8674,3.4123,0.3866
+range,funded,44034,162.91,0.5375,1.6272,0.5645,1.5117,0.1718
+range,not_funded,124754,-65.49,0.5236,1.1496,0.8424,3.3641,0.3875
+volatile,funded,35247,157.31,0.5234,1.6064,0.68,2.2268,0.2735
+volatile,not_funded,100942,-112.78,0.5146,1.1326,0.9645,4.1645,0.4563
+event-driven,funded,35173,146.55,0.5169,1.6044,0.703,2.3703,0.2828
+event-driven,not_funded,99392,-118.21,0.5111,1.1332,0.9888,4.3052,0.463

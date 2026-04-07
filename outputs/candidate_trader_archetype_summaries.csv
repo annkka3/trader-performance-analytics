@@ -1,0 +1,6 @@
+trader_archetype,traders,avg_trades_per_day,avg_win_rate,avg_rr,avg_drawdown_pct,avg_discipline_score,funded_rate,payout_rate,total_payout_usd
+disciplined_low_frequency,430,1.94,0.5499,1.8386,0.9335,79.38,0.6256,0.4651,438725.7
+patient_expectancy,2620,2.28,0.4547,2.0456,1.2098,72.76,0.516,0.3473,1897891.58
+balanced_systematic,4530,3.77,0.5308,1.2367,2.8881,51.65,0.2934,0.1907,1660424.6
+high_win_low_rr,1333,4.02,0.6367,0.8243,3.0674,46.25,0.195,0.0953,167026.89
+aggressive_overtrader,3087,6.12,0.5086,0.9812,5.0437,25.26,0.0658,0.0285,131410.18
